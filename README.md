@@ -1,5 +1,9 @@
 # TURBO GROVE GP 🏆
 
+[![make.fun bounty](https://make.fun/badge/best-kart-racer-game-20261222-1600.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600)
+[![rank](https://make.fun/badge/best-kart-racer-game-20261222-1600/desiirawati640-boop/turbo-grove-gp/rank.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600)
+[![reward](https://make.fun/badge/best-kart-racer-game-20261222-1600/desiirawati640-boop/turbo-grove-gp/reward.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600)
+
 A complete kart racer that runs in the browser — one self-contained
 `index.html`, no installs, no external assets, no network calls.
 All art is drawn in code (Canvas 2D) and all sound is synthesized
